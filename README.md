@@ -1,52 +1,41 @@
-# Torrent 2.0 - Desktop Streaming App
+# Torrent 2.0 - App de Streaming Desktop
 
-A modern desktop application for searching and streaming torrents instantly, built with Electron, Vite, React, and WebTorrent.
+Uma aplicação desktop moderna para buscar e assistir torrents instantaneamente, construída com Electron, Vite, React e WebTorrent.
 
-![Project Preview](/placeholder-image.png)
+![Prévia do Projeto](/placeholder-image.png)
 
-## 🚀 Features
+## 🚀 Funcionalidades
 
--   **Instant Streaming**: Watch movies and videos without waiting for the full download.
--   **Integrated Search**: Search for torrents directly within the app (powered by APIBay).
--   **Clean Interface**: Minimalist and distraction-free player.
--   **Desktop Native**: Built on Electron for a seamless desktop experience.
+-   **Streaming Instantâneo**: Assista filmes e vídeos sem esperar o download completo.
+-   **Busca Integrada**: Pesquise torrents diretamente no app (via APIBay).
+-   **Interface Limpa**: Player minimalista e livre de distrações.
+-   **Nativo para Desktop**: Construído em Electron para uma experiência desktop fluida.
 
-## 🛠️ Tech Stack
+## 🛠️ Tecnologias
 
--   **Electron**: Main process management and native window handling.
--   **Vite**: Blazing fast frontend tooling.
--   **React + TypeScript**: Type-safe and reactive UI.
--   **WebTorrent**: JavaScript implementation of the BitTorrent protocol.
--   **Axios**: HTTP requests for search integration.
+-   **Electron**: Gerenciamento do processo principal e janelas nativas.
+-   **Vite**: Ferramenta de frontend extremamente rápida.
+-   **React + TypeScript**: UI reativa e segura com tipagem.
+-   **WebTorrent**: Implementação JavaScript do protocolo BitTorrent.
+-   **Axios**: Requisições HTTP para integração da busca.
 
-## 📦 Installation & Usage
+## 📦 Instalação e Uso
 
-1.  **Clone the repository**
-    ```bash
-    git clone https://github.com/your-username/torrent-2.0.git
-    cd torrent-2.0
-    ```
-
-2.  **Install dependencies**
+1.  **Instalar dependências**
     ```bash
     npm install
-    # or
+    # ou
     yarn
     ```
 
-3.  **Run locally**
+2.  **Rodar localmente**
     ```bash
     npm run dev
     ```
 
 ## 🏗️ Build
 
-To create a production build for your OS:
+Para criar uma versão de produção para seu sistema operacional:
 
 ```bash
 npm run build
-```
-
-## 📝 License
-
-This project is open source and available under the [MIT License](LICENSE).
